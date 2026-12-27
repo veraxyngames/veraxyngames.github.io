@@ -27,7 +27,8 @@ p,ul{margin:0 0 16px}
 ul{padding-left:22px}
 li{margin:0 0 6px}
 /* The chosen language comes from the address: #tr, #en or #ru. English is the default. */
-section{display:none}
+/* Without the margin a #tr address would open below the header. */
+section{display:none;scroll-margin-top:100vh}
 section:target,#en{display:block}
 section:target~#en{display:none}
 
