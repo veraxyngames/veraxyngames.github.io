@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Veraxyn Games</title>
+<meta name="description" content="Veraxyn Games makes Rotating Match, a puzzle game in which one move turns four gems at once.">
+<link rel="icon" type="image/png" href="favicon.png">
+<style>
+:root{color-scheme:light dark;--page:#f5f6f8;--ink:#18202b;--soft:#566274;--line:#d9dee6;--accent:#c3203f}
+@media (prefers-color-scheme:dark){:root{--page:#0e131b;--ink:#eaeef4;--soft:#a5b1c1;--line:#273242;--accent:#ff7288}}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--page);color:var(--ink);font:17px/1.65 system-ui,"Segoe UI",Roboto,sans-serif}
+a{color:var(--accent);text-underline-offset:3px;overflow-wrap:anywhere}
+a:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:4px}
+header{background:#0e1118 radial-gradient(ellipse at 50% 45%,#17202c,#0e1118 72%)}
+nav{display:flex;flex-wrap:wrap;justify-content:flex-end;gap:4px 8px;max-width:960px;margin:0 auto;padding:16px 20px 0}
+nav a{padding:7px 12px;color:#dfe5ee;text-decoration:none;border-radius:8px}
+nav a:hover{background:#222c3a}
+nav .home{margin-right:auto}
+@media (max-width:480px){nav .home{flex:0 0 100%}nav{justify-content:flex-start;padding:12px 8px 0}}
+nav a:focus-visible{outline-color:#ff7288}
+main{max-width:960px;margin:0 auto;padding:36px 20px 72px}
+h1,h2,h3{line-height:1.25;text-wrap:balance}
+p,ul{margin:0 0 16px}
+ul{padding-left:22px}
+li{margin:0 0 6px}
+/* The chosen language comes from the address: #tr, #en or #ru. English is the default. */
+section{display:none}
+section:target,#en{display:block}
+section:target~#en{display:none}
+
+.logo{display:block;width:min(100%,760px);height:auto;margin:0 auto;-webkit-mask:linear-gradient(90deg,transparent,#000 9%,#000 91%,transparent);mask:linear-gradient(90deg,transparent,#000 9%,#000 91%,transparent)}
+.lead{max-width:34em;margin:0 0 40px;font-size:21px;line-height:1.5}
+.game{display:flex;gap:18px;align-items:center;margin:0 0 18px}
+.game img{width:84px;height:84px;border-radius:20px}
+.game h2{margin:0;font-size:30px}
+.game p{margin:2px 0 0;color:var(--soft)}
+.text{max-width:40em}
+.shots{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin:28px 0 32px}
+.shots img{display:block;width:100%;height:auto;border-radius:14px}
+.foot{padding-top:20px;border-top:1px solid var(--line)}
+@media (max-width:640px){.lead{font-size:19px}.shots{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;margin-right:-20px;padding:0 20px 10px 0}.shots img{flex:0 0 62%;width:62%;scroll-snap-align:start}}
+</style>
+</head>
+<body>
+<header>
+<nav aria-label="Languages"><a href="#en" lang="en" hreflang="en">English</a><a href="#tr" lang="tr" hreflang="tr">Türkçe</a><a href="#ru" lang="ru" hreflang="ru">Русский</a></nav>
+<h1 style="margin:0"><img class="logo" src="veraxyn-games.jpg" width="1200" height="407" alt="Veraxyn Games"></h1>
+</header>
+<main>
+<section id="tr" lang="tr">
+<p class="lead">Veraxyn Games, bildiğin bulmacalara yeni bir hamle ekler.</p>
+<div class="game"><img src="rotating-match.png" width="256" height="256" alt=""><div><h2>Rotating Match</h2><p>Android için bulmaca oyunu</p></div></div>
+<div class="text">
+<p>Pirinç bir vidaya dokun, çevresindeki dört taş birlikte dönsün. Tek hamleyle birkaç sırayı birden tamamlayıp zincirleme patlama başlatabilirsin.</p>
+<ul><li>On bölgede 300 bölüm, her bölgede ayrı bir kural</li><li>Savaşın ortasında taktik değiştiren on boss</li><li>İnternet bağlantısı gerekmez</li></ul>
+<p>Yakında Google Play’de.</p>
+</div>
+<div class="shots"><img src="tr-1.webp" width="540" height="960" loading="lazy" alt="8. bölümde dört taşın dönüşü"><img src="tr-2.webp" width="540" height="960" loading="lazy" alt="Mercan Resifi’nde zincirleme patlama"><img src="tr-3.webp" width="540" height="960" loading="lazy" alt="Şeker Diyarı’nda boss savaşı"><img src="tr-5.webp" width="540" height="960" loading="lazy" alt="Uzaydaki son savaş"></div>
+<p class="foot"><a href="privacy.html#tr">Gizlilik politikası</a><br>İletişim: <a href="mailto:veraxyngames@gmail.com">veraxyngames@gmail.com</a></p>
+</section>
+<section id="ru" lang="ru">
+<p class="lead">Veraxyn Games добавляет новый ход в знакомые головоломки.</p>
+<div class="game"><img src="rotating-match.png" width="256" height="256" alt=""><div><h2>Rotating Match</h2><p>Головоломка для Android</p></div></div>
+<div class="text">
+<p>Нажми на латунный винт, и четыре камня вокруг него повернутся вместе. Одним ходом можно собрать сразу несколько рядов и запустить каскад.</p>
+<ul><li>300 уровней в десяти мирах, в каждом своё правило</li><li>Десять боссов, которые меняют тактику посреди боя</li><li>Интернет не нужен</li></ul>
+<p>Скоро в Google Play.</p>
+</div>
+<div class="shots"><img src="ru-1.webp" width="540" height="960" loading="lazy" alt="Поворот четырёх камней на уровне 8"><img src="ru-2.webp" width="540" height="960" loading="lazy" alt="Каскад в коралловом рифе"><img src="ru-3.webp" width="540" height="960" loading="lazy" alt="Бой с боссом в мире сладостей"><img src="ru-5.webp" width="540" height="960" loading="lazy" alt="Последний бой в космосе"></div>
+<p class="foot"><a href="privacy.html#ru">Политика конфиденциальности</a><br>Контакты: <a href="mailto:veraxyngames@gmail.com">veraxyngames@gmail.com</a></p>
+</section>
+<section id="en" lang="en">
+<p class="lead">Veraxyn Games adds a new move to familiar puzzles.</p>
+<div class="game"><img src="rotating-match.png" width="256" height="256" alt=""><div><h2>Rotating Match</h2><p>Puzzle game for Android</p></div></div>
+<div class="text">
+<p>Tap a brass screw and the four gems around it turn together. One move can line up several rows at once and set off a cascade.</p>
+<ul><li>300 levels in ten worlds, each with its own rule</li><li>Ten bosses that change tactics halfway through the battle</li><li>No internet connection needed</li></ul>
+<p>Coming to Google Play.</p>
+</div>
+<div class="shots"><img src="en-1.webp" width="540" height="960" loading="lazy" alt="Turning four gems in level 8"><img src="en-2.webp" width="540" height="960" loading="lazy" alt="A cascade in the coral reef"><img src="en-3.webp" width="540" height="960" loading="lazy" alt="The battle with a candy boss"><img src="en-5.webp" width="540" height="960" loading="lazy" alt="The final battle in space"></div>
+<p class="foot"><a href="privacy.html#en">Privacy policy</a><br>Contact: <a href="mailto:veraxyngames@gmail.com">veraxyngames@gmail.com</a></p>
+</section>
+</main>
+<script>if(!location.hash){var l=(navigator.language||'').slice(0,2);if(l=='tr'||l=='ru')location.replace('#'+l)}</script>
+</body>
+</html>
